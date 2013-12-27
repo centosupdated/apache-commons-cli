@@ -3,7 +3,7 @@
 
 Name:             apache-%{short_name}
 Version:          1.2
-Release:          12%{?dist}
+Release:          13%{?dist}
 Summary:          Command Line Interface Library for Java
 Group:            Development/Libraries
 License:          ASL 2.0
@@ -54,6 +54,9 @@ This package contains the API documentation for %{name}.
 
 
 %changelog
+* Fri Dec 27 2013 Daniel Mach <dmach@redhat.com> - 1.2-13
+- Mass rebuild 2013-12-27
+
 * Fri Sep 20 2013 Mikolaj Izdebski <mizdebsk@redhat.com> - 1.2-12
 - Add BuildRequires on apache-commons-parent >= 26-7
 
